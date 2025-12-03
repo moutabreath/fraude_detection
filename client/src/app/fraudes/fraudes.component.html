@@ -1,0 +1,25 @@
+<section>
+  <header>
+    <div class="date-range-header">
+      <div class="date-input from-date">
+        <label for="fromDate">From:</label>
+        <input id="fromDate" type="date" [(ngModel)]="from">
+      </div>
+
+      <div class="date-input to-date">
+        <label for="toDate">To:</label>
+        <input type="date" [(ngModel)]="to">
+
+      </div>
+    </div>
+  </header>
+  <form>
+    <button class="primary" type="button" (click)="applyFilter()">Filter</button>
+  </form>
+  <div>
+    <canvasjs-chart [options]="chartOptions" [styles]="{width: '100%', height:'360px'}"></canvasjs-chart>
+  </div>
+  <footer>
+    <p>&copy; 2025 Grocery Revenue Tracker. All rights reserved.</p>
+  </footer>
+</section>

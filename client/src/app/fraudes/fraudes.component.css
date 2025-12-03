@@ -1,0 +1,25 @@
+.date-range-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+}
+
+.date-input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.date-input label {
+  white-space: nowrap;
+  margin-right: 5px;
+}
+
+.date-input input {
+  flex-grow: 1;
+  min-width: 130px;
+  padding: 6px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
